@@ -88,8 +88,22 @@ namespace Watermelon
                 OnPurchaseModuleInitted += callback;
         }
 
+        /// <summary>
+        /// 商店内购总开关。当前未接入真实支付（走 DummyIAPWrapper，点一下就会"购买成功"并直接
+        /// 白送金币/道具/礼包），因此这里统一拦住，只提示"该功能暂未开放"。
+        /// 以后接入真实支付时，把此常量改成 false 即可恢复购买。
+        /// </summary>
+        private const bool PURCHASE_LOCKED = true;
+
         public static void BuyProduct(ProductKeyType productKeyType)
         {
+            if (PURCHASE_LOCKED)
+            {
+                FloatingMessage.ShowMessage("该功能暂未开放");
+
+                return;
+            }
+
             wrapper.BuyProduct(productKeyType);
         }
 

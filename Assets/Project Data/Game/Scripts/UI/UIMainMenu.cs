@@ -52,19 +52,13 @@ namespace Watermelon
             coinsPanel.AddButton.onClick.AddListener(StoreButton);
 
             storeButton.Init(STORE_AD_RIGHT_OFFSET_X);
+
+            // 去除广告功能已下线：主页的 No Ads 按钮不再显示，也不再绑定购买回调
             noAdsButton.Init(STORE_AD_RIGHT_OFFSET_X);
+            noAdsButton.Hide(true);
 
             if (storeButton.IsValid)
                 storeButton.Button.onClick.AddListener(StoreButton);
-
-            if (!AdsManager.IsForcedAdEnabled())
-            {
-                noAdsButton.Hide(true);
-            }
-            else if (noAdsButton.IsValid)
-            {
-                noAdsButton.Button.onClick.AddListener(NoAdButton);
-            }
 
             NotchSaveArea.RegisterRectTransform(safeAreaRectTransform);
         }
@@ -192,14 +186,8 @@ namespace Watermelon
 
         private void ShowAdButton(bool immediately = false)
         {
-            if (AdsManager.IsForcedAdEnabled())
-            {
-                noAdsButton.Show(immediately);
-            }
-            else
-            {
-                noAdsButton.Hide(immediately: true);
-            }
+            // 去除广告功能已下线，No Ads 按钮任何情况下都不再出现
+            noAdsButton.Hide(immediately: true);
         }
 
         private void HideAdButton(bool immediately = false)

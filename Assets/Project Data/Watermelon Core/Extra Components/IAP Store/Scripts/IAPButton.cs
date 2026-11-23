@@ -47,7 +47,8 @@ namespace Watermelon.IAPStore
 
                 backImage.sprite = activeBackSprite;
 
-                priceText.text = IAPManager.GetProductLocalPriceString(key);
+                // 未接入真实支付，价格不再显示 "USD 0.00"，统一显示中文提示
+                priceText.text = "暂未开放";
             }
             else
             {
