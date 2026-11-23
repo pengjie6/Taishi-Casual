@@ -1,4 +1,4 @@
-using System.Collections;
+﻿using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using System.Collections.Generic;
@@ -9,12 +9,16 @@ namespace Watermelon
     {
         private const float MINIMUM_LOADING_TIME = 2.0f;
 
+        // 加载阶段只显示中文文案
+        private const string MESSAGE_LOADING = "正在加载…";
+        private const string MESSAGE_FINISHED = "加载完成";
+
         private static AsyncOperation loadingOperation;
 
         private static bool isReadyToHide;
         private static bool manualControlMode;
 
-        private static string loadingMessage;
+        private static string loadingMessage = MESSAGE_LOADING;
         private static List<LoadingTask> loadingTasks = new List<LoadingTask>();
 
         public static event LoadingCallback OnLoading;
@@ -22,13 +26,13 @@ namespace Watermelon
 
         public static void SetLoadingMessage(string message)
         {
-            loadingMessage = message;
+            loadingMessage = string.IsNullOrEmpty(message) ? MESSAGE_LOADING : message;
 
             float progress = 0.0f;
             if (loadingOperation != null)
                 progress = loadingOperation.progress;
 
-            OnLoading(progress, message);
+            OnLoading(progress, loadingMessage);
         }
 
         public static void AddTask(LoadingTask loadingTask)
@@ -94,7 +98,7 @@ namespace Watermelon
                 }
             }
 
-            OnLoading?.Invoke(1.0f, "Done");
+            OnLoading?.Invoke(1.0f, MESSAGE_FINISHED);
 
             yield return null;
 
@@ -140,7 +144,7 @@ namespace Watermelon
 
         public static void LoadGameScene(SimpleCallback onSceneLoaded = null)
         {
-            SetLoadingMessage("Loading..");
+            SetLoadingMessage(MESSAGE_LOADING);
 
             Tween.InvokeCoroutine(LoadSceneCoroutine(onSceneLoaded));
         }
@@ -160,8 +164,8 @@ namespace Watermelon
 
 // Changelog
 // v 0.2
-// � Loading graphics removed from Init scene
-// � Added GameLoadingSettings Init Module
-// � Added manual control mode (If manual mode is enabled, the loading screen will be active until GameLoading.MarkAsReadyToHide method has been called)
+// - Loading graphics removed from Init scene
+// - Added GameLoadingSettings Init Module
+// - Added manual control mode (If manual mode is enabled, the loading screen will be active until GameLoading.MarkAsReadyToHide method has been called)
 // v 0.1
-// � Added basic version
+// - Added basic version

@@ -498,7 +498,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.97999054, b: 0.3830188, a: 1}
+  m_Color: {r: 0.5823637, g: 0.983941, b: 0.9924528, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -1100,7 +1100,7 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 21300000, guid: 53e483f8b99998f4f913d1aade2ae3d6,
+      objectReference: {fileID: 21300000, guid: f5b8203be20c0714381bf52eafafee4f,
         type: 3}
     - target: {fileID: 441734603266637188, guid: 45c5541ea8cbd194f8138524693fa094,
         type: 3}
@@ -1357,7 +1357,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 8daa5f32447b87f45b41ee0a2785ad14, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 014834e5234427946856378c7063cd45, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
