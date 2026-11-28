@@ -21,6 +21,10 @@ namespace Watermelon.IAPStore
         [SerializeField] Sprite activeBackSprite;
         [SerializeField] Sprite unactiveBackSprite;
 
+        [Space]
+        [Tooltip("大于 0 时改为用星币购买，不再走真实内购")]
+        [SerializeField] int coinsPrice;
+
         private ProductKeyType key;
         private ProductData product;
 
@@ -48,7 +52,7 @@ namespace Watermelon.IAPStore
                 backImage.sprite = activeBackSprite;
 
                 // 未接入真实支付，价格不再显示 "USD 0.00"，统一显示中文提示
-                priceText.text = "暂未开放";
+                priceText.text = coinsPrice > 0 ? $"{coinsPrice} 星币" : "暂未开放";
             }
             else
             {
@@ -67,6 +71,30 @@ namespace Watermelon.IAPStore
         private void OnButtonClicked()
         {
             AudioController.PlaySound(AudioController.Sounds.buttonSound);
+
+            if (coinsPrice > 0)
+            {
+                if (!CurrenciesController.HasAmount(CurrencyType.Coins, coinsPrice))
+                {
+                    FloatingMessage.ShowMessage("星币不够啦，再去闯一关吧");
+
+                    return;
+                }
+
+                CurrenciesController.Substract(CurrencyType.Coins, coinsPrice);
+
+                IAPStoreOffer offer = GetComponentInParent<IAPStoreOffer>();
+                if (offer != null)
+                {
+                    offer.GrantByCoins();
+                }
+                else
+                {
+                    Debug.LogError("[IAP Store] 找不到礼包组件，无法发放奖励");
+                }
+
+                return;
+            }
 
             IAPManager.BuyProduct(key);
         }

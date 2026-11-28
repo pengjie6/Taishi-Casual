@@ -59,6 +59,21 @@ namespace Watermelon.IAPStore
             gameObject.SetActive(false);
         }
 
+        /// <summary>
+        /// 用星币购买成功后由 IAPButton 调用：发奖，并处理一次性礼包的置灰。
+        /// </summary>
+        public void GrantByCoins()
+        {
+            ApplyOffer();
+
+            save.Value = true;
+
+            if (product != null && product.ProductType == ProductType.NonConsumable)
+            {
+                Disable();
+            }
+        }
+
         private void OnPurchaseComplete(ProductKeyType key)
         {
             if (productKey == key)

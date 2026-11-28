@@ -62,6 +62,14 @@ public class AdConfirm : MonoBehaviour
         this.gameObject.SetActive(false);
     }
 
+    /// <summary>
+    /// 由外部按钮在弹窗出现后绑定领奖回调。
+    /// </summary>
+    public void SetCallback(Action callBack)
+    {
+        onCompleted = callBack;
+    }
+
     void OnConfirm()
     {
 #if UNITY_EDITOR

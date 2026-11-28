@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   tag: 0
   wasmResourceUrl: http://
-  OutputDir: "E:\\unitystudy\\project\\Unity2022_\u6CE1\u6CE1\u5F39\u5C04\u5408\u6210_BubbleMerge\\Unity2022_\u6CE1\u6CE1\u5F39\u5C04\u5408\u6210_BubbleMerge\\Unity2022_\u6CE1\u6CE1\u5F39\u5C04\u5408\u6210_BubbleMerge\\tt-minigame"
+  OutputDir: "D:\\unitystudy\\project\\\u6CE1\u6CE1\u5F39\u5C04\\tt-minigame"
   useByteAudioAPI: 0
   wasmMemorySize: 256
   isWebGL2: 1
@@ -55,12 +55,12 @@ MonoBehaviour:
   _appId: ttc5aab3175bd752dc07
   version: 
   autoVersion: 0
-  _webglPackagePath: "E:\\unitystudy\\project\\Unity2022_\u6CE1\u6CE1\u5F39\u5C04\u5408\u6210_BubbleMerge\\Unity2022_\u6CE1\u6CE1\u5F39\u5C04\u5408\u6210_BubbleMerge\\Unity2022_\u6CE1\u6CE1\u5F39\u5C04\u5408\u6210_BubbleMerge\\tt-minigame\\tt-minigame"
+  _webglPackagePath: "D:\\unitystudy\\project\\\u6CE1\u6CE1\u5F39\u5C04\\tt-minigame\\tt-minigame"
   _orientation: 0
   _iOSPerformancePlus: 0
   _menuButtonStyle: 0
   _publishType: 0
   publishDesc: 
-  idePath: "E:/douyinDeveloper/@bytedminiprogram-ide/\u6296\u97F3\u5F00\u53D1\u8005\u5DE5\u5177.exe"
+  idePath: "D:/TikTok_Developer/@bytedminiprogram-ide/\u6296\u97F3\u5F00\u53D1\u8005\u5DE5\u5177.exe"
   isConvert: 0
   isOldBuildFormat: 0

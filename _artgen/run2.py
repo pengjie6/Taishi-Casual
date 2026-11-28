@@ -1,0 +1,10 @@
+import build
+build.b_ingredients(); print('ing ok')
+build.b_items(); print('items ok')
+build.b_cage(); print('cage ok')
+build.b_crate(); print('crate ok')
+build.b_powerups(); print('pu ok')
+build.b_results(); print('results ok')
+build.b_store(); print('store ok')
+build.b_particles(); print('fx ok')
+build.b_mapeditor(); print('editor ok')

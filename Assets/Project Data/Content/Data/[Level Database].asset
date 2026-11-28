@@ -65,7 +65,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: b92e29ae3fcfbb8468507283bd427b91, type: 2}
   branches:
   - branch: 0
-    backgroundColor: {r: 0.44593906, g: 0.60264957, b: 0.6698113, a: 1}
+    backgroundColor: {r: 0.99, g: 0.52, b: 0.44, a: 1}
     requirementUIPrefab: {fileID: 2333677794826614514, guid: fdf7fa33322f3f74dbf337a2552e5600,
       type: 3}
     stages:
@@ -73,7 +73,7 @@ MonoBehaviour:
     - icon: {fileID: 21300000, guid: 4c24057e72fdffb4bb87ea12bd07d2f2, type: 3}
     - icon: {fileID: 21300000, guid: 4922fb459f99f4f41b9903063ef17ff7, type: 3}
   - branch: 1
-    backgroundColor: {r: 0.5188679, g: 0.31040242, b: 0.24265115, a: 1}
+    backgroundColor: {r: 1.00, g: 0.79, b: 0.33, a: 1}
     requirementUIPrefab: {fileID: 2333677794826614514, guid: fdf7fa33322f3f74dbf337a2552e5600,
       type: 3}
     stages:
@@ -81,7 +81,7 @@ MonoBehaviour:
     - icon: {fileID: 21300000, guid: 19929f870e7385746b5f1ee179a3ac1b, type: 3}
     - icon: {fileID: 21300000, guid: d47d0b8d240c71e4ab06f0488aadcd97, type: 3}
   - branch: 2
-    backgroundColor: {r: 0.04705883, g: 0.29803923, b: 0.19215688, a: 1}
+    backgroundColor: {r: 0.42, g: 0.83, b: 0.60, a: 1}
     requirementUIPrefab: {fileID: 2333677794826614514, guid: fdf7fa33322f3f74dbf337a2552e5600,
       type: 3}
     stages:
@@ -89,7 +89,7 @@ MonoBehaviour:
     - icon: {fileID: 21300000, guid: 9d95be5def7426542b797c9a8d639961, type: 3}
     - icon: {fileID: 21300000, guid: 8e52184f74fa14343bb64768402fa8ce, type: 3}
   - branch: 3
-    backgroundColor: {r: 0.455017, g: 0.67556155, b: 0.8679245, a: 1}
+    backgroundColor: {r: 0.38, g: 0.66, b: 0.98, a: 1}
     requirementUIPrefab: {fileID: 2333677794826614514, guid: fdf7fa33322f3f74dbf337a2552e5600,
       type: 3}
     stages:
@@ -97,7 +97,7 @@ MonoBehaviour:
     - icon: {fileID: 21300000, guid: 1d08ced9e364b314ca0ebbee6a2fe8a6, type: 3}
     - icon: {fileID: 21300000, guid: d20e87284c812a8429ee5561ddde1e1a, type: 3}
   - branch: 4
-    backgroundColor: {r: 0.8862745, g: 0.5108213, b: 0, a: 1}
+    backgroundColor: {r: 0.74, g: 0.52, b: 0.98, a: 1}
     requirementUIPrefab: {fileID: 2333677794826614514, guid: fdf7fa33322f3f74dbf337a2552e5600,
       type: 3}
     stages:
@@ -105,7 +105,7 @@ MonoBehaviour:
     - icon: {fileID: 21300000, guid: 3c728b3bf1500364a9a18e34cba6496a, type: 3}
     - icon: {fileID: 21300000, guid: 189d1fadc5e9023489b38a239dc5287a, type: 3}
   - branch: 5
-    backgroundColor: {r: 0.11061384, g: 0.7075472, b: 0.5009165, a: 1}
+    backgroundColor: {r: 1.00, g: 0.55, b: 0.76, a: 1}
     requirementUIPrefab: {fileID: 2333677794826614514, guid: fdf7fa33322f3f74dbf337a2552e5600,
       type: 3}
     stages:
@@ -113,7 +113,7 @@ MonoBehaviour:
     - icon: {fileID: 21300000, guid: 5b76ff36e56055048b532487dac6a4a0, type: 3}
     - icon: {fileID: 21300000, guid: 7a68ca5b257e4f34a9d4421a31717ab2, type: 3}
   - branch: 6
-    backgroundColor: {r: 1, g: 0.69394857, b: 0.51482475, a: 1}
+    backgroundColor: {r: 0.34, g: 0.85, b: 0.83, a: 1}
     requirementUIPrefab: {fileID: 2333677794826614514, guid: fdf7fa33322f3f74dbf337a2552e5600,
       type: 3}
     stages:
@@ -121,7 +121,7 @@ MonoBehaviour:
     - icon: {fileID: 21300000, guid: 3686338beed824f4fb2e302b65faa727, type: 3}
     - icon: {fileID: 21300000, guid: e17f8c2271fe6ef4dbc7132bc71b7f60, type: 3}
   - branch: 7
-    backgroundColor: {r: 1, g: 0.5529412, b: 0.45882356, a: 1}
+    backgroundColor: {r: 1.00, g: 0.70, b: 0.52, a: 1}
     requirementUIPrefab: {fileID: 2333677794826614514, guid: fdf7fa33322f3f74dbf337a2552e5600,
       type: 3}
     stages:
@@ -129,7 +129,7 @@ MonoBehaviour:
     - icon: {fileID: 21300000, guid: a4ec62d14843d1047bedf2538eccd7b2, type: 3}
     - icon: {fileID: 21300000, guid: b7a87c1a521fc8b4eb84c322147a64a9, type: 3}
   - branch: 8
-    backgroundColor: {r: 0.75769967, g: 0.6041804, b: 0.9339623, a: 1}
+    backgroundColor: {r: 0.62, g: 0.52, b: 0.99, a: 1}
     requirementUIPrefab: {fileID: 2333677794826614514, guid: fdf7fa33322f3f74dbf337a2552e5600,
       type: 3}
     stages:
@@ -137,7 +137,7 @@ MonoBehaviour:
     - icon: {fileID: 21300000, guid: 9e53878f887a2e243b662adc86651334, type: 3}
     - icon: {fileID: 21300000, guid: b55bb3da1d0208e459d33c151dc8e62f, type: 3}
   - branch: 9
-    backgroundColor: {r: 0.8584906, g: 0.30846325, b: 0.28809187, a: 1}
+    backgroundColor: {r: 0.95, g: 0.34, b: 0.48, a: 1}
     requirementUIPrefab: {fileID: 2333677794826614514, guid: fdf7fa33322f3f74dbf337a2552e5600,
       type: 3}
     stages:

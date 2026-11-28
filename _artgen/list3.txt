@@ -1,0 +1,6 @@
+wall_1.png
+wall_2.png
+UI/loading_bg.png
+Map/map_c1.png
+Map/map_bottom.png
+Icon/icon.png

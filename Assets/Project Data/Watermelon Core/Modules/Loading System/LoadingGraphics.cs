@@ -7,8 +7,8 @@ namespace Watermelon
     public class LoadingGraphics : MonoBehaviour
     {
         // 加载界面只允许显示中文，任何模块传入的英文提示都会在这里被翻译成中文
-        private const string MESSAGE_LOADING = "正在加载…";
-        private const string MESSAGE_FINISHED = "加载完成";
+        private const string MESSAGE_LOADING = "正在揉捏黏土…";
+        private const string MESSAGE_FINISHED = "捏好啦！";
 
         [SerializeField] TextMeshProUGUI loadingText;
         [SerializeField] Image backgroundImage;

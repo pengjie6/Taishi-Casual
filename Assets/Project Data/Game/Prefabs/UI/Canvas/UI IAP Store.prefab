@@ -65,7 +65,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "300 \u91D1\u5E01"
+  m_text: "300 \u661F\u5E01"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 781095ea128f1d64884a9fd28a6cead2, type: 2}
   m_sharedMaterial: {fileID: -1362382178054292002, guid: 781095ea128f1d64884a9fd28a6cead2,
@@ -1901,7 +1901,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "300 \u91D1\u5E01"
+  m_text: "300 \u661F\u5E01"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 781095ea128f1d64884a9fd28a6cead2, type: 2}
   m_sharedMaterial: {fileID: -1362382178054292002, guid: 781095ea128f1d64884a9fd28a6cead2,
@@ -2186,7 +2186,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\u65B0\u624B\u793C\u76D2"
+  m_text: "\u65B0\u624B\u9ECF\u571F\u5305"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 781095ea128f1d64884a9fd28a6cead2, type: 2}
   m_sharedMaterial: {fileID: -1362382178054292002, guid: 781095ea128f1d64884a9fd28a6cead2,
@@ -2861,7 +2861,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\u56FE\u5F62\u793C\u76D2"
+  m_text: "\u9ECF\u571F\u793C\u76D2"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 781095ea128f1d64884a9fd28a6cead2, type: 2}
   m_sharedMaterial: {fileID: -1362382178054292002, guid: 781095ea128f1d64884a9fd28a6cead2,
@@ -4229,6 +4229,7 @@ MonoBehaviour:
   loadingObject: {fileID: 6872495499082180244}
   activeBackSprite: {fileID: 21300000, guid: 707f4a8cd16084649b85184ef96d4c21, type: 3}
   unactiveBackSprite: {fileID: 21300000, guid: 5c3f758ad7d676449bf987931f506c76, type: 3}
+  coinsPrice: 260
 --- !u!1 &7077113191772471784
 GameObject:
   m_ObjectHideFlags: 0
@@ -4574,7 +4575,7 @@ MonoBehaviour:
   infiniteLifeDuration: 2
   powerUps: 00000000010000000200000003000000
   powerUpsAmount: 2
-  coinsAmount: 400
+  coinsAmount: 150
   powerUpsText: {fileID: 7781400926203902536}
   livesText: {fileID: 1844958803933598662}
   coinsText: {fileID: 6668787101384966757}
@@ -5004,6 +5005,7 @@ MonoBehaviour:
   loadingObject: {fileID: 3072174513621297049}
   activeBackSprite: {fileID: 21300000, guid: 707f4a8cd16084649b85184ef96d4c21, type: 3}
   unactiveBackSprite: {fileID: 21300000, guid: 5c3f758ad7d676449bf987931f506c76, type: 3}
+  coinsPrice: 420
 --- !u!1 &9199664625660754563
 GameObject:
   m_ObjectHideFlags: 0
