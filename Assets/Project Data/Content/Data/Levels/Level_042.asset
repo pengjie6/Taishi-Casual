@@ -10,9 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a70f3410f70d99a46953bdfa1cb4655c, type: 3}
-  m_Name: Level_042
+  m_Name: 流沙第042关
   m_EditorClassIdentifier: 
-  note: 'Leaf + x2 Wind + x4 Bomb + x7 Ice(1hp) + x2 Box(1hp) '
+  note: 流沙秘境第42关
   bubblesOnTheFieldAmount: 7
   turnsLimit: 34
   coinsReward: 20

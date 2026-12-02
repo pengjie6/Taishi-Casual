@@ -51,7 +51,7 @@ MonoBehaviour:
     type: 3}
   startCounter: 2
   comboTextOffset: {x: 0.5, y: 0.5, z: -1}
-  comboText: "\u8FDE\u51FB X{0}\uFF01"
+  comboText: "\u6C99\u66B4\u8FDE\u51FB X{0}\uFF01"
   showDuration: 0.1
   showEasing: 0
   hideDuration: 0.1

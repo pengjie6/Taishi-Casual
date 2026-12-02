@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e6c018d8e81ea3d4fab8628d1e58d13a, type: 3}
   m_Name: Setup Guide Info
   m_EditorClassIdentifier: 
-  gameName: 巧摆图形通关
+  gameName: 流沙秘境闯关
   documentationURL: https://www.notion.so/wmelongames/Bubble-Merge-f7791ab382b14057913470ff0876bbc3
   windowButtons: []
   folderButtons:

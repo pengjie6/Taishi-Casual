@@ -10,19 +10,19 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 50df450a5e7c6e14a9b21fc7efe5d8b0, type: 3}
-  m_Name: PU Moves Settings
+  m_Name: 沙漏设置
   m_EditorClassIdentifier: 
   type: 0
   icon: {fileID: 21300000, guid: 568302ba18eb2244691de6d889727848, type: 3}
   behaviorPrefab: {fileID: 3063647110883700352, guid: 4d964638e821fda49a71e036a5174989,
     type: 3}
   defaultAmount: 3
-  description: "\u989D\u5916\u83B7\u5F97 5 \u6B65\uFF01"
+  description: "\u6C99\u6F0F\u8D60\u4E88 5 \u6B65\uFF01"
   requiredLevel: 3
   backgroundColor: {r: 1, g: 0.90588236, b: 0.4745098, a: 1}
   backgroundSolidColor: {r: 0.7490196, g: 0.54509807, b: 0, a: 0.49019608}
   currencyType: 0
   price: 100
   purchaseAmount: 3
-  floatingMessage: "+{0} \u6B65\u6570"
+  floatingMessage: "+{0} \u6C99\u6B65"
   extraTurns: 5

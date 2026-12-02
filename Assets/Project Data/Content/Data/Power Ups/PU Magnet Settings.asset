@@ -10,21 +10,21 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d7a506956eda4a648958506fd58f0f02, type: 3}
-  m_Name: PU Magnet Settings
+  m_Name: 磁沙石设置
   m_EditorClassIdentifier: 
   type: 2
   icon: {fileID: 21300000, guid: 19043367229a7744b976e25d5cba334b, type: 3}
   behaviorPrefab: {fileID: 3063647110883700352, guid: 000116e29f41f1c48bc376e428662dbc,
     type: 3}
   defaultAmount: 3
-  description: "\u6CE1\u6CE1\u4F1A\u76F8\u4E92\u5438\u9644\uFF01"
+  description: "\u6C99\u6676\u4F1A\u76F8\u4E92\u5438\u9644\uFF01"
   requiredLevel: 2
   backgroundColor: {r: 0.32156864, g: 0.7529412, b: 1, a: 1}
   backgroundSolidColor: {r: 0.16078432, g: 0.41568628, b: 0.7294118, a: 0.49019608}
   currencyType: 0
   price: 120
   purchaseAmount: 3
-  floatingMessage: "\u78C1\u94C1\u5DF2\u6FC0\u6D3B"
+  floatingMessage: "\u78C1\u6C99\u77F3\u5DF2\u6FC0\u6D3B"
   magnetDuration: 30
   attractionSettings:
     AttractionEnabled: 1

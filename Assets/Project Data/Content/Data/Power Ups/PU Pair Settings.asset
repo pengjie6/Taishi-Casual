@@ -10,18 +10,18 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5a89802bde20eaa42a3974b8883058f1, type: 3}
-  m_Name: PU Pair Settings
+  m_Name: 双生沙纹设置
   m_EditorClassIdentifier: 
   type: 1
   icon: {fileID: 21300000, guid: e58666447a513cc49883ace73d712195, type: 3}
   behaviorPrefab: {fileID: 4874613128413248082, guid: f7869679593dbc64595d6d3d9fe08214,
     type: 3}
   defaultAmount: 3
-  description: "\u5B8C\u6210\u4E00\u5BF9\uFF01"
+  description: "\u96C6\u9F50\u4E00\u5BF9\u6C99\u7EB9\uFF01"
   requiredLevel: 4
   backgroundColor: {r: 0.05882353, g: 1, b: 0.72156864, a: 1}
   backgroundSolidColor: {r: 0.05882353, g: 0.54901963, b: 0.50980395, a: 1}
   currencyType: 0
   price: 60
   purchaseAmount: 3
-  floatingMessage: "\u5DF2\u5339\u914D\uFF01"
+  floatingMessage: "\u6C99\u7EB9\u5DF2\u5339\u914D\uFF01"

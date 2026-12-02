@@ -9,7 +9,7 @@ namespace Watermelon
     [RequireComponent(typeof(TextMeshProUGUI))]
     public class UILevelNumberText : MonoBehaviour
     {
-        private const string LEVEL_LABEL = "第 {0} 关";
+        private const string LEVEL_LABEL = "流沙第 {0} 关";
         private static UILevelNumberText instance;
 
         [SerializeField] UIScaleAnimation uIScalableObject;

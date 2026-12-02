@@ -13,7 +13,7 @@ namespace Watermelon.BubbleMerge
 
         public void Show(int levelId)
         {
-            levelText.text = "第 " + (levelId + 1) + " 关";
+            levelText.text = "流沙第 " + (levelId + 1) + " 关";
             gameObject.SetActive(true);
 
             resultPreview.sprite = LevelController.Database.GetLevel(levelId).Requirements.Recipe.ResultPreview;

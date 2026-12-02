@@ -14,6 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   maxLivesCount: 5
   oneLifeRestorationDuration: 1800
-  fullText: 已满
+  fullText: 沙晶已满
   timespanFormat: '{0:mm\:ss}'
   longTimespanFormat: '{0:hh\:mm\:ss}'
