@@ -3,13 +3,13 @@ using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
+using Watermelon.BubbleMerge;
 
 namespace Watermelon
 {
     [RequireComponent(typeof(TextMeshProUGUI))]
     public class UILevelNumberText : MonoBehaviour
     {
-        private const string LEVEL_LABEL = "第 {0} 关";
         private static UILevelNumberText instance;
 
         [SerializeField] UIScaleAnimation uIScalableObject;
@@ -75,7 +75,7 @@ namespace Watermelon
 
         private void UpdateLevelNumber()
         {
-            levelNumberText.text = string.Format(LEVEL_LABEL, (SaveController.LevelId + 1));
+            levelNumberText.text = CloudLevelName.Format(SaveController.LevelId);
         }
 
     }

@@ -2328,7 +2328,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "\u9690\u85CF"
+  m_Text: "\u6536\u8D77"
 --- !u!222 &1631043368
 CanvasRenderer:
   m_ObjectHideFlags: 0

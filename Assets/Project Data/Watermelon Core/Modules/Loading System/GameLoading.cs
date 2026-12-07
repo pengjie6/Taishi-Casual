@@ -10,7 +10,7 @@ namespace Watermelon
         private const float MINIMUM_LOADING_TIME = 2.0f;
 
         // 加载阶段只显示中文文案
-        private const string MESSAGE_LOADING = "正在揉捏黏土…";
+        private const string MESSAGE_LOADING = "正在编织云朵…";
         private const string MESSAGE_FINISHED = "捏好啦！";
 
         private static AsyncOperation loadingOperation;

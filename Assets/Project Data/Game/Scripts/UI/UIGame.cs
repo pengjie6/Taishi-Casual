@@ -87,7 +87,7 @@ namespace Watermelon
 
         public void OnLevelStarted(int level)
         {
-            levelText.text = string.Format("第 {0} 关", level + 1);
+            levelText.text = CloudLevelName.Format(level);
 
             powerUpsUIController.OnLevelStarted(level);
         }
