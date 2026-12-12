@@ -37,19 +37,45 @@ namespace Watermelon.IAPStore
 
             product = IAPManager.GetProductData(productKey);
 
-            if (product.IsPurchased || product.ProductType == ProductType.NonConsumable && save.Value)
+            // 用金币购买的礼盒没有 IAPButton，这里全部做空引用保护
+            bool isNonConsumable = product != null && product.ProductType == ProductType.NonConsumable;
+            bool isPurchased = (product != null && product.IsPurchased) || (isNonConsumable && save.Value);
+
+            if (isPurchased)
             {
                 ReapplyOffer();
-                if (product.ProductType == ProductType.NonConsumable)
+
+                if (isNonConsumable)
                     Disable();
-                else
+                else if (purchaseButton != null)
                     purchaseButton.Init(productKey);
             }
             else
             {
-                purchaseButton.Init(productKey);
+                if (purchaseButton != null)
+                    purchaseButton.Init(productKey);
+
                 IAPManager.OnPurchaseComplete += OnPurchaseComplete;
             }
+        }
+
+        /// <summary>
+        /// 金币购买成功后发放礼盒内容。一次性礼盒会同时标记已购买并隐藏。
+        /// </summary>
+        public void ApplyCoinPurchase()
+        {
+            if (save == null)
+                save = SaveController.GetSaveObject<SimpleBoolSave>($"Product_{productKey}");
+
+            if (product != null && product.ProductType == ProductType.NonConsumable && save.Value)
+                return;
+
+            ApplyOffer();
+
+            save.Value = true;
+
+            if (product != null && product.ProductType == ProductType.NonConsumable)
+                Disable();
         }
 
         public void Disable()

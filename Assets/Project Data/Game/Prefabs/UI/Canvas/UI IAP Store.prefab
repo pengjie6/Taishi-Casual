@@ -403,15 +403,14 @@ MonoBehaviour:
 '
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 781095ea128f1d64884a9fd28a6cead2, type: 2}
-  m_sharedMaterial: {fileID: -1362382178054292002, guid: 781095ea128f1d64884a9fd28a6cead2,
-    type: 2}
+  m_sharedMaterial: {fileID: 2100000, guid: 7906325890bf429bbd66a1fe0c3da2b2, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4282078358
-  m_fontColor: {r: 0.5882353, g: 0.32941177, b: 0.23137257, a: 1}
+    rgba: 4287618559
+  m_fontColor: {r: 1.0, g: 0.8666667, b: 0.5607843, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -1364,15 +1363,14 @@ MonoBehaviour:
   m_text: x1
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 781095ea128f1d64884a9fd28a6cead2, type: 2}
-  m_sharedMaterial: {fileID: -1362382178054292002, guid: 781095ea128f1d64884a9fd28a6cead2,
-    type: 2}
+  m_sharedMaterial: {fileID: 2100000, guid: 7906325890bf429bbd66a1fe0c3da2b2, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4282078358
-  m_fontColor: {r: 0.5882353, g: 0.32941177, b: 0.23137257, a: 1}
+    rgba: 4287618559
+  m_fontColor: {r: 1.0, g: 0.8666667, b: 0.5607843, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -3239,15 +3237,14 @@ MonoBehaviour:
   m_text: "2\u5C0F\u65F6"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 781095ea128f1d64884a9fd28a6cead2, type: 2}
-  m_sharedMaterial: {fileID: -1362382178054292002, guid: 781095ea128f1d64884a9fd28a6cead2,
-    type: 2}
+  m_sharedMaterial: {fileID: 2100000, guid: 7906325890bf429bbd66a1fe0c3da2b2, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4282078358
-  m_fontColor: {r: 0.5882353, g: 0.32941177, b: 0.23137257, a: 1}
+    rgba: 4287618559
+  m_fontColor: {r: 1.0, g: 0.8666667, b: 0.5607843, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -3449,15 +3446,14 @@ MonoBehaviour:
   m_text: x400
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 781095ea128f1d64884a9fd28a6cead2, type: 2}
-  m_sharedMaterial: {fileID: -1362382178054292002, guid: 781095ea128f1d64884a9fd28a6cead2,
-    type: 2}
+  m_sharedMaterial: {fileID: 2100000, guid: 7906325890bf429bbd66a1fe0c3da2b2, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4282078358
-  m_fontColor: {r: 0.5882353, g: 0.32941177, b: 0.23137257, a: 1}
+    rgba: 4287618559
+  m_fontColor: {r: 1.0, g: 0.8666667, b: 0.5607843, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -3736,15 +3732,14 @@ MonoBehaviour:
 '
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 781095ea128f1d64884a9fd28a6cead2, type: 2}
-  m_sharedMaterial: {fileID: -1362382178054292002, guid: 781095ea128f1d64884a9fd28a6cead2,
-    type: 2}
+  m_sharedMaterial: {fileID: 2100000, guid: 7906325890bf429bbd66a1fe0c3da2b2, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4282078358
-  m_fontColor: {r: 0.5882353, g: 0.32941177, b: 0.23137257, a: 1}
+    rgba: 4287618559
+  m_fontColor: {r: 1.0, g: 0.8666667, b: 0.5607843, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -4220,15 +4215,18 @@ MonoBehaviour:
   m_GameObject: {fileID: 6880672148595136740}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2ecf93014a8a16543a51dabf3be71bf7, type: 3}
+  m_Script: {fileID: 11500000, guid: 3f8c2a6d1b9e4f7a8c5d2e0b1a9f3c7d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  offer: {fileID: 2874701234891668282}
   backImage: {fileID: 5064938984713915070}
   button: {fileID: 1620083929312348456}
   priceText: {fileID: 6948108793376731489}
   loadingObject: {fileID: 6872495499082180244}
-  activeBackSprite: {fileID: 21300000, guid: 707f4a8cd16084649b85184ef96d4c21, type: 3}
-  unactiveBackSprite: {fileID: 21300000, guid: 5c3f758ad7d676449bf987931f506c76, type: 3}
+  price: 300
+  priceSuffix: " \u6C99\u6676"
+  notEnoughMessage: "\u6C99\u6676\u4E0D\u8DB3"
+
 --- !u!1 &7077113191772471784
 GameObject:
   m_ObjectHideFlags: 0
@@ -4324,7 +4322,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   productKey: 2
-  purchaseButton: {fileID: 2025533528929467972}
+  purchaseButton: {fileID: 0}
   powerUps:
   - text: {fileID: 6751419168491056455}
     type: 0
@@ -4408,15 +4406,14 @@ MonoBehaviour:
 '
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 781095ea128f1d64884a9fd28a6cead2, type: 2}
-  m_sharedMaterial: {fileID: -1362382178054292002, guid: 781095ea128f1d64884a9fd28a6cead2,
-    type: 2}
+  m_sharedMaterial: {fileID: 2100000, guid: 7906325890bf429bbd66a1fe0c3da2b2, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4282078358
-  m_fontColor: {r: 0.5882353, g: 0.32941177, b: 0.23137257, a: 1}
+    rgba: 4287618559
+  m_fontColor: {r: 1.0, g: 0.8666667, b: 0.5607843, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -4570,7 +4567,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   productKey: 1
-  purchaseButton: {fileID: 6157513109637318079}
+  purchaseButton: {fileID: 0}
   infiniteLifeDuration: 2
   powerUps: 00000000010000000200000003000000
   powerUpsAmount: 2
@@ -4796,15 +4793,14 @@ MonoBehaviour:
 '
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 781095ea128f1d64884a9fd28a6cead2, type: 2}
-  m_sharedMaterial: {fileID: -1362382178054292002, guid: 781095ea128f1d64884a9fd28a6cead2,
-    type: 2}
+  m_sharedMaterial: {fileID: 2100000, guid: 7906325890bf429bbd66a1fe0c3da2b2, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4282078358
-  m_fontColor: {r: 0.5882353, g: 0.32941177, b: 0.23137257, a: 1}
+    rgba: 4287618559
+  m_fontColor: {r: 1.0, g: 0.8666667, b: 0.5607843, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -4995,15 +4991,18 @@ MonoBehaviour:
   m_GameObject: {fileID: 8615781674674612327}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2ecf93014a8a16543a51dabf3be71bf7, type: 3}
+  m_Script: {fileID: 11500000, guid: 3f8c2a6d1b9e4f7a8c5d2e0b1a9f3c7d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  offer: {fileID: 5106364015081455576}
   backImage: {fileID: 2801438719004514724}
   button: {fileID: 5090060699755702070}
   priceText: {fileID: 3054108336149309240}
   loadingObject: {fileID: 3072174513621297049}
-  activeBackSprite: {fileID: 21300000, guid: 707f4a8cd16084649b85184ef96d4c21, type: 3}
-  unactiveBackSprite: {fileID: 21300000, guid: 5c3f758ad7d676449bf987931f506c76, type: 3}
+  price: 300
+  priceSuffix: " \u6C99\u6676"
+  notEnoughMessage: "\u6C99\u6676\u4E0D\u8DB3"
+
 --- !u!1 &9199664625660754563
 GameObject:
   m_ObjectHideFlags: 0
@@ -5197,7 +5196,7 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 1585bef02e1d02741bd6f5f8323bdaec, type: 3}
---- !u!224 &8127754260126640384 stripped
+--- !u!224 &8127754260126640384
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 8156791952208202623, guid: 1585bef02e1d02741bd6f5f8323bdaec,
     type: 3}
@@ -5321,7 +5320,7 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: a4c285bef68efed428ace83f139fea69, type: 3}
---- !u!224 &6543655168949114031 stripped
+--- !u!224 &6543655168949114031
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 4839367100879253612, guid: a4c285bef68efed428ace83f139fea69,
     type: 3}
@@ -5455,7 +5454,7 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 555a0b4ccf10dc24c8680d6f06276dea, type: 3}
---- !u!224 &7812173435403053862 stripped
+--- !u!224 &7812173435403053862
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 5555132286735917705, guid: 555a0b4ccf10dc24c8680d6f06276dea,
     type: 3}
@@ -5579,7 +5578,7 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 042c04c13eac6214a810c4ee60545faa, type: 3}
---- !u!224 &6743106728198898511 stripped
+--- !u!224 &6743106728198898511
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 8156791952208202623, guid: 042c04c13eac6214a810c4ee60545faa,
     type: 3}
@@ -5703,7 +5702,7 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: fe935df4c2c59094198c6fc5c8006ea7, type: 3}
---- !u!224 &4455763975464054182 stripped
+--- !u!224 &4455763975464054182
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 8156791952208202623, guid: fe935df4c2c59094198c6fc5c8006ea7,
     type: 3}
@@ -5827,7 +5826,7 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8bd707ccc762a5c40b83682643736deb, type: 3}
---- !u!114 &420054264455642755 stripped
+--- !u!114 &420054264455642755
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 7419030964210182584, guid: 8bd707ccc762a5c40b83682643736deb,
     type: 3}
@@ -5839,7 +5838,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 538d9b6d42e5c3740b13b134c6aa1abf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
---- !u!224 &714943378442163533 stripped
+--- !u!224 &714943378442163533
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 7694990730049815158, guid: 8bd707ccc762a5c40b83682643736deb,
     type: 3}
@@ -5973,7 +5972,7 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0880782c6a2209f4dba1249ba18a8afe, type: 3}
---- !u!224 &1573827745668569116 stripped
+--- !u!224 &1573827745668569116
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 9220444062157575407, guid: 0880782c6a2209f4dba1249ba18a8afe,
     type: 3}
@@ -6097,7 +6096,7 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f2242d84974bc7b41b8e7e1725e5ae25, type: 3}
---- !u!224 &4206985644550035961 stripped
+--- !u!224 &4206985644550035961
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 4939875129731407270, guid: f2242d84974bc7b41b8e7e1725e5ae25,
     type: 3}

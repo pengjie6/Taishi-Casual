@@ -29,6 +29,8 @@ public class TikTokPlatform : IAdPlatform
     private Action onRewardSuccess;
     private Action<string> onRewardFail;
     private float prevTimeScale = 1f;
+    private bool isRewardedVideoShowing = false;
+    private Coroutine timeScaleWatchdogCoroutine = null;
 
     // 插屏广告
     private TTInterstitialAd interAdIns;
@@ -251,6 +253,8 @@ public class TikTokPlatform : IAdPlatform
         try
         {
             rewardedVideoAd.Show();
+
+            this.StartTimeScaleWatchdog();
         }
         catch (Exception e)
         {
@@ -261,10 +265,61 @@ public class TikTokPlatform : IAdPlatform
         }
     }
 
+    /// <summary>
+    /// 广告层面偶尔不会回调 OnClose / OnError（比如系统强制关闭广告）。
+    /// 这时 Time.timeScale 会一直停在 0，整个游戏看起来「卡住不动」，局内也不会有气泡出现。
+    /// 这里加个兜底：超过 120 秒还没收到回调就直接恢复游戏时间。
+    /// </summary>
+    private void StartTimeScaleWatchdog()
+    {
+        this.isRewardedVideoShowing = true;
+
+        if (AdManager.Instance == null)
+            return;
+
+        this.StopTimeScaleWatchdog();
+        this.timeScaleWatchdogCoroutine = AdManager.Instance.StartCoroutine(this.TimeScaleWatchdogCoroutine());
+    }
+
+    private void StopTimeScaleWatchdog()
+    {
+        if (this.timeScaleWatchdogCoroutine != null && AdManager.Instance != null)
+        {
+            AdManager.Instance.StopCoroutine(this.timeScaleWatchdogCoroutine);
+        }
+
+        this.timeScaleWatchdogCoroutine = null;
+    }
+
+    private IEnumerator TimeScaleWatchdogCoroutine()
+    {
+        float waitedSeconds = 0f;
+
+        while (this.isRewardedVideoShowing && waitedSeconds < 120f)
+        {
+            yield return new WaitForSecondsRealtime(1f);
+
+            waitedSeconds += 1f;
+        }
+
+        this.timeScaleWatchdogCoroutine = null;
+
+        if (this.isRewardedVideoShowing)
+        {
+            Debug.LogWarning("[抖音广告] 激励视频超过 120 秒没有回调，强制恢复游戏时间");
+
+            this.isRewardedVideoShowing = false;
+            this.RestoreTimeScale();
+        }
+    }
+
     private void RestoreTimeScale()
     {
+        this.isRewardedVideoShowing = false;
+
         onRewardSuccess = null;
         onRewardFail = null;
+
         Time.timeScale = prevTimeScale <= 0f ? 1f : prevTimeScale;
     }
 

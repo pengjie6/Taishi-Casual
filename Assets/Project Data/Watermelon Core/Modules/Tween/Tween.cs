@@ -433,6 +433,8 @@ namespace Watermelon
                     }
                     else
                     {
+                        try
+                        {
                         if (tween.IsActive && !tween.IsPaused)
                         {
                             if (!tween.IsUnscaled)
@@ -474,6 +476,11 @@ namespace Watermelon
                                 tween.Kill();
                             }
                         }
+                        }
+                        catch (System.Exception __tweenException)
+                        {
+                            HandleTweenException(tween, __tweenException);
+                        }
                     }
                 }
             }
@@ -510,6 +517,8 @@ namespace Watermelon
                     }
                     else
                     {
+                        try
+                        {
                         if (tween.IsActive && !tween.IsPaused)
                         {
                             if (!tween.IsUnscaled)
@@ -536,6 +545,11 @@ namespace Watermelon
 
                                 tween.Kill();
                             }
+                        }
+                        }
+                        catch (System.Exception __tweenException)
+                        {
+                            HandleTweenException(tween, __tweenException);
                         }
                     }
                 }
@@ -573,6 +587,8 @@ namespace Watermelon
                     }
                     else
                     {
+                        try
+                        {
                         if (tween.IsActive && !tween.IsPaused)
                         {
                             if (!tween.IsUnscaled)
@@ -599,6 +615,11 @@ namespace Watermelon
 
                                 tween.Kill();
                             }
+                        }
+                        }
+                        catch (System.Exception __tweenException)
+                        {
+                            HandleTweenException(tween, __tweenException);
                         }
                     }
                 }
@@ -745,6 +766,24 @@ namespace Watermelon
 
             lateRequiresActiveReorganization = false;
             lateReorganizeFromID = -1;
+        }
+
+        private static float lastTweenExceptionLogTime = -100f;
+
+        /// <summary>
+        /// 单个补间的回调抛出异常时：终止该补间并节流打日志。
+        /// 否则异常会在 Tween.Update 里每帧复现，把整个补间系统（包括关卡/气泡动画）一起卡死。
+        /// </summary>
+        private void HandleTweenException(TweenCase tween, System.Exception exception)
+        {
+            tween.Kill();
+
+            if (Time.unscaledTime - lastTweenExceptionLogTime < 5f)
+                return;
+
+            lastTweenExceptionLogTime = Time.unscaledTime;
+
+            Debug.LogError($"[Tween] 补间回调异常，已终止该补间：{tween.GetType().Name} / {exception.GetType().Name}: {exception.Message}");
         }
 
         public static void MarkForKilling(TweenCase tween)

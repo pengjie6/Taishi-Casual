@@ -56,17 +56,25 @@ public class AdConfirm : MonoBehaviour
         btnConfirm?.onClick.AddListener(this.OnConfirm);
     }
 
+    /// <summary>
+    /// 给场景里已经存在的弹窗绑定领奖回调（按钮是直接 SetActive 弹窗的，不会走 Show()）。
+    /// </summary>
+    public void SetCallback(Action onReward)
+    {
+        onCompleted = onReward;
+    }
+
 
     private void OnClose()
     {
-        this.gameObject.SetActive(false);
+        ClosePanel();
     }
 
     void OnConfirm()
     {
 #if UNITY_EDITOR
-        onCompleted?.Invoke();
-        this.OnClose();
+        ExecuteCallback();
+        ClosePanel();
 #else
         if (AdManager.Instance == null)
         {
@@ -81,8 +89,41 @@ public class AdConfirm : MonoBehaviour
     private void OnAdWatched()
     {
         Debug.Log("广告观看完成");
-        onCompleted?.Invoke();
-        OnClose();
+        ExecuteCallback();
+        ClosePanel();
+    }
+
+    /// <summary>
+    /// 执行领奖回调。回调里抛异常也必须让弹窗正常关闭，
+    /// 否则整块面板会一直盖在游戏上，局内就点不动、也没法继续玩了。
+    /// </summary>
+    private void ExecuteCallback()
+    {
+        Action callback = onCompleted;
+        onCompleted = null;
+
+        if (callback == null)
+            return;
+
+        try
+        {
+            callback.Invoke();
+        }
+        catch (Exception exception)
+        {
+            Debug.LogError("[广告] 领奖回调异常：" + exception);
+        }
+    }
+
+    private void ClosePanel()
+    {
+        onCompleted = null;
+
+        // 抖音广告期间会把 Time.timeScale 置 0，广告如果异常退出没恢复，游戏会一直「冻住」
+        if (Time.timeScale <= 0f)
+            Time.timeScale = 1f;
+
+        gameObject.SetActive(false);
     }
 
     private void OnAdError(string errorMessage)
