@@ -24,6 +24,17 @@ namespace Watermelon.IAPStore
         private ProductKeyType key;
         private ProductData product;
 
+        // ---- 金币购买配置 ----
+        // 白名单内的商品不走真实支付，改为消耗金币购买。
+        // 价格直接改下面字典里的数字即可。
+        private static readonly Dictionary<ProductKeyType, int> CoinPrices = new Dictionary<ProductKeyType, int>
+        {
+            { ProductKeyType.StarterPack, 500 },   // 新手礼盒：500 金币
+            { ProductKeyType.PowerUpsPack, 300 },  // 图形礼盒：300 金币
+        };
+
+        private bool IsCoinPurchase => CoinPrices.ContainsKey(key);
+
         private void Awake()
         {
             button.onClick.AddListener(OnButtonClicked);
@@ -47,8 +58,16 @@ namespace Watermelon.IAPStore
 
                 backImage.sprite = activeBackSprite;
 
-                // 未接入真实支付，价格不再显示 "USD 0.00"，统一显示中文提示
-                priceText.text = "暂未开放";
+                if (IsCoinPurchase)
+                {
+                    // 金币购买商品：显示所需金币数量
+                    priceText.text = $"{CoinPrices[key]}金币";
+                }
+                else
+                {
+                    // 未接入真实支付，价格不再显示 "USD 0.00"，统一显示中文提示
+                    priceText.text = "暂未开放";
+                }
             }
             else
             {
@@ -67,6 +86,14 @@ namespace Watermelon.IAPStore
         private void OnButtonClicked()
         {
             AudioController.PlaySound(AudioController.Sounds.buttonSound);
+
+            if (IsCoinPurchase)
+            {
+                // 金币购买：走金币扣费流程，不经过 IAP 支付
+                IAPManager.BuyProductWithCoins(key, CoinPrices[key]);
+
+                return;
+            }
 
             IAPManager.BuyProduct(key);
         }

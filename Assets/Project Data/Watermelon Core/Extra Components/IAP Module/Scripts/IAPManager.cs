@@ -107,6 +107,28 @@ namespace Watermelon
             wrapper.BuyProduct(productKeyType);
         }
 
+        /// <summary>
+        /// 金币购买：先检查并扣除金币，再广播购买完成事件，
+        /// 让对应的商店礼包（StartedPackOffer / PowerUpsOffer 等）照常发放内容。
+        /// </summary>
+        public static void BuyProductWithCoins(ProductKeyType productKeyType, int price)
+        {
+            if (price < 0)
+                price = 0;
+
+            if (!CurrenciesController.HasAmount(CurrencyType.Coins, price))
+            {
+                FloatingMessage.ShowMessage("金币不足");
+
+                return;
+            }
+
+            if (price > 0)
+                CurrenciesController.Substract(CurrencyType.Coins, price);
+
+            OnPurchaseCompled(productKeyType);
+        }
+
         public static ProductData GetProductData(ProductKeyType productKeyType)
         {
             return wrapper.GetProductData(productKeyType);
